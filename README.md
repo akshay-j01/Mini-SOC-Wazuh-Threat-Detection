@@ -56,7 +56,7 @@ A SOC Level 1 analyst accesses the Wazuh Dashboard through a web browser to moni
 
 ### Architecture Diagram
 
-![Wazuh SOC Lab Architecture](screenshots/wazuh-soc-architecture.png)
+![Wazuh SOC Lab Architecture](screenshots/07_final_report/50_Wazuh_SOC_Architecture.drawio.png)
 
 ## 📅 Project Implementation
 
