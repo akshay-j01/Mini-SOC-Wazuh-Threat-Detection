@@ -1,10 +1,9 @@
 # 🛡️ Building a Mini SOC: Real-Time Threat Detection & Incident Response Lab with Wazuh XDR
 
-![Wazuh](https://img.shields.io/badge/Wazuh-XDR-blue)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04-orange)
-![Windows](https://img.shields.io/badge/Windows-11-blue)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-Virtualization-green)
-![Cybersecurity](https://img.shields.io/badge/Domain-Cybersecurity-red)
+
+
+
+
 
 ## 📌 Project Overview
 
@@ -30,58 +29,34 @@ The objective is to understand and perform practical SOC Level 1 (L1) activities
 
 ## 🛠️ Tools & Technologies
 
-| Technology | Purpose |
-|---|---|
-| Wazuh 4.9 | Security monitoring and threat detection |
-| Ubuntu Server 22.04 LTS | SOC server |
-| Windows 11 | Monitored endpoint |
-| Oracle VirtualBox | Virtualization |
-| Wazuh Manager | Security event analysis |
-| Wazuh Indexer | Security data storage and indexing |
-| Wazuh Dashboard | Security monitoring interface |
-| Wazuh Agent | Endpoint event collection |
-| PowerShell | Windows security testing |
-| MITRE ATT&CK | Threat technique classification |
+| Technology              | Purpose                                  |
+| ----------------------- | ---------------------------------------- |
+| Wazuh 4.9               | Security monitoring and threat detection |
+| Ubuntu Server 22.04 LTS | SOC server                               |
+| Windows 11              | Monitored endpoint                       |
+| Oracle VirtualBox       | Virtualization                           |
+| Wazuh Manager           | Security event analysis                  |
+| Wazuh Indexer           | Security data storage and indexing       |
+| Wazuh Dashboard         | Security monitoring interface            |
+| Wazuh Agent             | Endpoint event collection                |
+| PowerShell              | Windows security testing                 |
+| MITRE ATT&CK            | Threat technique classification          |
 
 ## 🏗️ Lab Architecture
 
-```text
-                MINI SOC LAB
+This section presents the overall architecture of the Mini Security Operations Center (SOC) environment built using Wazuh XDR.
 
-       ┌──────────────────────────┐
-       │       WINDOWS 11         │
-       │                          │
-       │       Wazuh Agent        │
-       │                          │
-       │  Security Event Logs     │
-       │  File Integrity Monitoring│
-       │  Endpoint Monitoring     │
-       └────────────┬─────────────┘
-                    │
-                    │ Security Events
-                    ▼
-       ┌──────────────────────────┐
-       │      UBUNTU SERVER       │
-       │                          │
-       │      Wazuh Manager       │
-       │      Wazuh Indexer       │
-       │      Wazuh Dashboard     │
-       │                          │
-       │   Threat Detection       │
-       │   Alert Investigation    │
-       │   Custom Detection Rules │
-       └────────────┬─────────────┘
-                    │
-                    ▼
-       ┌──────────────────────────┐
-       │       SOC ANALYST        │
-       │                          │
-       │   Monitor Alerts         │
-       │   Investigate Events     │
-       │   Analyze Threats        │
-       │   Incident Response      │
-       └──────────────────────────┘
-```
+The architecture consists of a Windows 11 host configured with the Wazuh Agent and an Ubuntu Server 22.04 virtual machine hosting the Wazuh Manager, Wazuh Indexer, and Wazuh Dashboard.
+
+The Wazuh Agent collects endpoint security events and forwards them to the Wazuh Manager for analysis and threat detection. The Wazuh Indexer stores and indexes security data, while the Wazuh Dashboard provides a centralized interface for monitoring alerts, investigating security events, and analyzing potential threats.
+
+The lab also incorporates custom detection rules, File Integrity Monitoring (FIM), Rootcheck, Security Configuration Assessment (SCA), and Active Response capabilities.
+
+A SOC Level 1 analyst accesses the Wazuh Dashboard through a web browser to monitor security alerts, investigate suspicious activities, and perform incident analysis.
+
+### Architecture Diagram
+
+![Wazuh SOC Lab Architecture](screenshots/wazuh-soc-architecture.png)
 
 ## 📅 Project Implementation
 
@@ -156,16 +131,16 @@ Explored Wazuh Active Response configuration using the firewall-drop command for
 
 ## 🔍 Security Monitoring Use Cases
 
-| Use Case | Description |
-|---|---|
-| Failed Login Detection | Identify repeated failed authentication attempts |
-| File Integrity Monitoring | Detect file creation and modification |
-| EICAR Test Detection | Test antivirus detection event collection |
-| USB Device Detection | Monitor USB device connection events |
-| PowerShell Monitoring | Identify potentially suspicious PowerShell commands |
-| Vulnerability Detection | Review installed software for known vulnerabilities |
-| MITRE ATT&CK | Map security events to attack techniques |
-| Active Response | Explore automated response configurations |
+| Use Case                  | Description                                         |
+| ------------------------- | --------------------------------------------------- |
+| Failed Login Detection    | Identify repeated failed authentication attempts    |
+| File Integrity Monitoring | Detect file creation and modification               |
+| EICAR Test Detection      | Test antivirus detection event collection           |
+| USB Device Detection      | Monitor USB device connection events                |
+| PowerShell Monitoring     | Identify potentially suspicious PowerShell commands |
+| Vulnerability Detection   | Review installed software for known vulnerabilities |
+| MITRE ATT&CK              | Map security events to attack techniques            |
+| Active Response           | Explore automated response configurations           |
 
 ## 📂 Repository Structure
 
@@ -183,27 +158,21 @@ Mini-SOC-Wazuh-Threat-Detection/
 │   ├── 05_alert_investigation/
 │   ├── 06_custom_rules_response/
 │   └── 07_final_report/
-│
-├── configuration/
-│
-├── custom-rules/
-│
-└── documentation/
 ```
 
 ## 📸 Screenshots & Project Evidence
 
 Project screenshots are organized into seven implementation stages:
 
-| Folder | Description |
-|---|---|
-| `01_server_setup` | VirtualBox and Ubuntu Server setup |
-| `02_agent_deployment` | Windows Wazuh Agent deployment |
-| `03_monitoring_configuration` | Endpoint monitoring configuration |
-| `04_security_event_testing` | Security event testing |
-| `05_alert_investigation` | Wazuh alert investigation |
-| `06_custom_rules_response` | Custom detection and response rules |
-| `07_final_report` | Final project report and evidence |
+| Folder                        | Description                         |
+| ----------------------------- | ----------------------------------- |
+| `01_server_setup`             | VirtualBox and Ubuntu Server setup  |
+| `02_agent_deployment`         | Windows Wazuh Agent deployment      |
+| `03_monitoring_configuration` | Endpoint monitoring configuration   |
+| `04_security_event_testing`   | Security event testing              |
+| `05_alert_investigation`      | Wazuh alert investigation           |
+| `06_custom_rules_response`    | Custom detection and response rules |
+| `07_final_report`             | Final project report and evidence   |
 
 ## 📚 Key Learning Outcomes
 
